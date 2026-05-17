@@ -32,6 +32,8 @@ $(call soong_config_set,qtidisplay,bitclk_rate_permissive,true)
 $(call soong_config_set,surfaceflinger,vrrr_injection_mock,true)
 
 # Fingerprint
+TARGET_HAS_UDFPS := true
+
 $(call soong_config_set_bool,qtidisplay,oplus_udfps,true)
 $(call soong_config_set_bool,qtidisplay,oplus_udfps_input_press,true)
 
