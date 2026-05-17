@@ -13,6 +13,8 @@ $(call inherit-product, device/oneplus/pagani/device.mk)
 # Inherit some common Lineage stuff.
 $(call inherit-product, vendor/lineage/config/common_full_phone.mk)
 
+TARGET_DISABLE_MATLOG := true
+
 PRODUCT_NAME := lineage_pagani
 PRODUCT_DEVICE := pagani
 PRODUCT_MANUFACTURER := OnePlus
