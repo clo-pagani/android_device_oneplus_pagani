@@ -1479,6 +1479,7 @@ odm/etc/sensor/config/pakala_mtp_oplus_smart_prox.json
 odm/etc/sensor/config/pakala_mtp_pocket.json
 odm/etc/sensor/config/sns_gyro_cal.json
 odm/etc/sensor/sensor_config.json
+my_product/etc/fusionlight_profile/fusionlight_Main_2_3.json:odm/etc/fusionlight.json
 vendor/etc/sensors/config/json.lst
 vendor/etc/sensors/config/qsh_camera_common.json
 vendor/etc/sensors/config/qsh_camera_paganiFront_3.json
