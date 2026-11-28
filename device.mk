@@ -31,6 +31,9 @@ $(call soong_config_set,surfaceflinger,arr_use_oplus_ltpo_rates,true)
 $(call soong_config_set,qtidisplay,bitclk_rate_permissive,true)
 $(call soong_config_set,surfaceflinger,vrrr_injection_mock,true)
 
+# Dolby
+$(call inherit-product, hardware/dolby/dolby.mk)
+
 # Fingerprint
 TARGET_HAS_UDFPS := true
 

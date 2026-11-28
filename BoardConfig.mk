@@ -31,6 +31,13 @@ TARGET_VENDOR_PROP += $(DEVICE_PATH)/properties/vendor.prop
 # Recovery
 TARGET_RECOVERY_UI_MARGIN_HEIGHT := 103
 
+# Sepolicy
+BOARD_VENDOR_SEPOLICY_DIRS += $(DEVICE_PATH)/sepolicy/vendor
+
+# VINTF
+# hardware/dolby installs its DMS, Codec2 and DVS manifests through PRODUCT_COPY_FILES
+BUILD_BROKEN_VINTF_PRODUCT_COPY_FILES := true
+
 # Include the proprietary files BoardConfig.
 include vendor/oneplus/pagani/BoardConfigVendor.mk
 

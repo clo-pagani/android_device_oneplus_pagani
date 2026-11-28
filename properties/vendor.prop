@@ -16,3 +16,8 @@ vendor.usb.product_string=OnePlus 13T
 # Camera
 ro.vendor.oplus.market.enname=OnePlus 13T
 ro.vendor.oplus.market.name=OnePlus 13T
+
+# Dolby
+ro.vendor.audio.dolby.dax.disable.fast.check=true
+ro.vendor.audio.dolby.dax.support=true
+ro.vendor.audio.dolby.surround.enable=true
